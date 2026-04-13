@@ -1,0 +1,29 @@
+
+.seclogin{
+  width: 60%;
+  float: right;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  background-color: blue;
+  height: 100%;
+  /* align-items: center; */
+  height: 100vh;
+}
+
+p{
+  text-align: justify;
+  margin-left: 250px;
+}
+
+input{
+  align-items: baseline;
+  width: 300px;
+  margin-left: 250px;
+}
+
+button{
+  width: 180px;
+  margin-left: 310px;
+  border-radius: 30px;
+}
