@@ -13,10 +13,10 @@ function App() {
       <section className='seclogin'>
         <img src={logo} alt="logo" className='logo' />
         <div className='logins'>
-          <p>login</p>
+          <p>Login</p>
           <input type="text" placeholder=' Digite seu usuário' />
-          <p>senha</p>
-          <input type="text" placeholder=' Digite sua senha' />
+          <p>Senha</p>
+          <input type="password" placeholder=' Digite sua senha' />
         </div>
         <button>Entrar</button>
       </section>
