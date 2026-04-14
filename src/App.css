@@ -5,25 +5,56 @@
   font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
   display: flex;
   flex-direction: column;
-  background-color: blue;
+  background-color: #fcfcff;
   height: 100%;
   /* align-items: center; */
   height: 100vh;
 }
 
-p{
-  text-align: justify;
-  margin-left: 250px;
+.logo{
+  width: 300px;
+  margin-left: 35%;
 }
+
+.logins{
+  margin-top: 15vh;
+  align-items: center;
+  text-align: center;
+  float: left;
+  margin-right: 20%;
+}
+
 
 input{
   align-items: baseline;
   width: 300px;
   margin-left: 250px;
+  margin-bottom: 20px;
+  height: 30px;
+  border: none;
+  border-radius: 20px;
+}
+
+p{
+  margin-bottom: 5px;
 }
 
 button{
   width: 180px;
-  margin-left: 310px;
+  height: 50px;
+  margin-left: 415px;
   border-radius: 30px;
+  margin-top: 10px;
+  background: #0099ff;
+  color: #e2e2e2;
+  font-weight: 800;
+}
+
+.secimagem{
+  background: url('./assets/img1.jpg');
+  height: 100vh;
+  width: 50%;
+  background-size: cover;
+  background-position-x: 40%;
+  background-repeat: no-repeat;
 }

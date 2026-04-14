@@ -3,6 +3,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
+import logo from './assets/activesoft.png'
 
 function App() {
 
@@ -10,16 +11,18 @@ function App() {
     <>
     <main>
       <section className='seclogin'>
-        <h1>Logo</h1>
-        <p>login</p>
-        <input type="text" placeholder='Digite seu usuário' />
-        <p>senha</p>
-        <input type="text" placeholder='Digite sua senha' />
+        <img src={logo} alt="logo" className='logo' />
+        <div className='logins'>
+          <p>login</p>
+          <input type="text" placeholder=' Digite seu usuário' />
+          <p>senha</p>
+          <input type="text" placeholder=' Digite sua senha' />
+        </div>
         <button>Entrar</button>
       </section>
 
       <section className='secimagem'>
-        imagem
+      
       </section>
     </main>
     </>
